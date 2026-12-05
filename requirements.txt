@@ -1,0 +1,7 @@
+# GPU(CUDA) 버전 PyTorch 는 아래처럼 먼저 설치:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1
+torchvision==0.29.1
+opencv-python-headless==5.1.0.95
+numpy
+tqdm

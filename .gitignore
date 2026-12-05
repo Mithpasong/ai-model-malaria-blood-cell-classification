@@ -1,0 +1,21 @@
+# 데이터셋 (용량이 크고 각 출처에서 직접 받아야 함)
+01 Parasitized/
+02 Uninfected/
+07 target/
+data_gray/
+Thick_*/
+Thin_*/
+*.zip
+
+# 실행 결과 (README용 이미지는 assets/ 에 따로 보관)
+results/
+preview/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 기타
+Thumbs.db
+.vscode/
